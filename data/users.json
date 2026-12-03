@@ -1,0 +1,49 @@
+[
+  {
+    "id": "demo-user-001",
+    "name": "Demo Learner",
+    "email": "demo@careerpilot.test",
+    "salt": "5d1c0e8a7b3f4a6c9e2d1f0a8b7c6d5e",
+    "hash": "d1c98ac29e535ad2188cd7e02ef59cf8825b887e9f9d841a72f905d8acd95594889076de8c08cdd099337a26301f7e9126810704a7a3e9d0ac49a37d82978294",
+    "createdAt": "2026-09-11T12:00:00.000Z",
+    "progress": {
+      "careerMatch": true,
+      "resumeReviewed": true,
+      "interviewPractice": true
+    },
+    "subscription": {
+      "planId": "free",
+      "planName": "Starter",
+      "status": "active"
+    },
+    "applications": [
+      {
+        "id": "app-demo-1",
+        "company": "Ferncrest Labs",
+        "role": "Front-End Developer",
+        "location": "Remote",
+        "status": "saved",
+        "createdAt": "2026-09-08T10:00:00.000Z",
+        "updatedAt": "2026-09-08T10:00:00.000Z"
+      },
+      {
+        "id": "app-demo-2",
+        "company": "Brightmoor Consulting",
+        "role": "Technology Analyst",
+        "location": "Dubai",
+        "status": "applied",
+        "createdAt": "2026-09-09T10:00:00.000Z",
+        "updatedAt": "2026-09-09T10:00:00.000Z"
+      },
+      {
+        "id": "app-demo-3",
+        "company": "Saltmarsh Software",
+        "role": "Full-Stack Developer",
+        "location": "Remote",
+        "status": "interview",
+        "createdAt": "2026-09-10T10:00:00.000Z",
+        "updatedAt": "2026-09-11T10:00:00.000Z"
+      }
+    ]
+  }
+]

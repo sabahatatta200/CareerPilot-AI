@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="CareerPilot AI is a portfolio demo by Sabahat Atta (software developer): career matching, resume scoring, interview practice and a job application tracker. Not a real service." />
+  <title>CareerPilot AI · Portfolio demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="demo-ribbon-bar" role="note">Portfolio demo by Sabahat Atta &middot; not a real career service &middot; all companies and data are made up</div>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="CareerPilot AI home"><span class="brand-mark">➤</span><span>CareerPilot <b>AI</b></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a><a href="#career-agent">Career Agent</a><a href="#assessment">Career Match</a><a href="#job-tracker">Job Tracker</a><a href="#company-fit">Companies</a><a href="#career-tools">AI Tools</a><a href="#pricing">Plans</a>
+      </nav>
+      <div class="nav-actions" id="navActions"><button class="btn ghost" data-open="login">Demo login</button><button class="btn primary" data-open="register">Try the demo</button></div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero-section career-hero">
+      <div class="hero-bg"></div>
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span>✦</span> AI CAREER & JOB SEARCH WORKSPACE</div>
+          <h1>Find the right role. Become <em>application-ready.</em></h1>
+          <p>CareerPilot AI helps you choose a career direction, measure your role fit, improve your CV, practice interviews and track every job application from one focused workspace.</p>
+          <div class="hero-actions"><button class="btn primary big" onclick="document.querySelector('#assessment').scrollIntoView({behavior:'smooth'})">Check my career fit <span>→</span></button><button class="btn outline big" onclick="document.querySelector('#job-tracker').scrollIntoView({behavior:'smooth'})">Open job tracker</button></div>
+          <div class="hero-proof">
+            <div class="avatar-stack"><img src="assets/people/learner-portrait.jpg" alt=""><img src="assets/career/fullstack.jpg" alt=""><img src="assets/career/digital.jpg" alt=""><img src="assets/career/data.jpg" alt=""></div>
+            <div><b>8 career directions</b><span>Role-fit and skill-gap guidance</span></div>
+            <div class="rating"><b>Application workflow</b><span>Match → Prepare → Apply → Interview → Offer</span></div>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="assets/people/hero-learner.jpg" alt="Learner working on a laptop (illustrative image)" />
+          <div class="career-badge readiness-badge"><span>Job Readiness</span><strong>82%</strong><small>3 actions left before applying</small></div>
+          <div class="application-float"><span>APPLICATION PIPELINE</span><div><b>12</b><small>Saved</small></div><div><b>5</b><small>Applied</small></div><div><b>2</b><small>Interviews</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="companies" class="company-band">
+      <div class="wrap">
+        <div class="company-title"><span>PRACTICE EMPLOYER RESEARCH WITH FICTIONAL EXAMPLE COMPANIES</span><small>Every company name in this demo is made up.</small></div>
+        <div class="logo-row" aria-label="Fictional example companies">
+          <div class="co-chip"><span class="co-mark" style="--c:#2f7d5b">FL</span><b>Ferncrest Labs</b></div><div class="co-chip"><span class="co-mark" style="--c:#3d5fc4">QC</span><b>Quillstack Cloud</b></div><div class="co-chip"><span class="co-mark" style="--c:#8a4fc2">LD</span><b>Larkspur Data</b></div><div class="co-chip"><span class="co-mark" style="--c:#c2602f">OD</span><b>Orbitwell Digital</b></div><div class="co-chip"><span class="co-mark" style="--c:#1f8a9c">BC</span><b>Brightmoor Consulting</b></div><div class="co-chip"><span class="co-mark" style="--c:#6a7385">SS</span><b>Saltmarsh Software</b></div><div class="co-chip"><span class="co-mark" style="--c:#b8436b">VS</span><b>Velvetgrid Systems</b></div><div class="co-chip"><span class="co-mark" style="--c:#4d7a1f">PA</span><b>Pinewhistle AI</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap compact">
+      <div class="section-bar"><div><span class="kicker">CAREER INTELLIGENCE</span><h2>Built for career decisions, application quality and job-search execution.</h2><p>Use AI-style analysis to make better career decisions, prepare stronger applications and keep your job search organized.</p></div><a class="text-link" href="#career-tools">Open AI tools →</a></div>
+      <div class="feature-grid eight">
+        <article><div class="icon blue">◎</div><h3>Career Fit Score</h3><p>Compare your interests, strengths and current skills against target roles.</p></article>
+        <article><div class="icon blue">↗</div><h3>Skills Gap</h3><p>See what you already match and what employers may expect next.</p></article>
+        <article><div class="icon blue">▤</div><h3>Resume Intelligence</h3><p>Review role keywords, measurable impact and missing resume evidence.</p></article>
+        <article><div class="icon purple">◌</div><h3>Interview Coach</h3><p>Practice behavioral answers and get feedback on structure and evidence.</p></article>
+        <article><div class="icon purple">▣</div><h3>Application Tracker</h3><p>Move opportunities from saved to applied, interview and offer stages.</p></article>
+        <article><div class="icon green">⌁</div><h3>Company Fit</h3><p>Research example employers by role family, skills and hiring focus.</p></article>
+        <article><div class="icon green">◴</div><h3>Readiness Score</h3><p>Track whether your CV, projects, skills and interview practice are ready.</p></article>
+        <article><div class="icon purple">★</div><h3>Career Proof</h3><p>Generate a readiness summary you can use to plan your next actions.</p></article>
+      </div>
+    </section>
+
+    <section id="career-agent" class="section agent-section">
+      <div class="wrap agent-showcase">
+        <div class="agent-copy">
+          <span class="kicker">CAREER GUIDE AGENT</span>
+          <h2>Ask what to do next. Get a focused career action plan.</h2>
+          <p>The Career Guide Agent connects your role direction, readiness milestones and application pipeline to recommend the next useful action instead of giving generic career advice.</p>
+          <div class="agent-capabilities">
+            <span>✦ Role direction</span><span>✦ CV next steps</span><span>✦ Skill priorities</span><span>✦ Interview prep</span><span>✦ Application strategy</span><span>✦ 7-day plans</span>
+          </div>
+          <div class="agent-prompt-row">
+            <button type="button" data-agent-prompt="Plan my next 7 days">Plan my next 7 days</button>
+            <button type="button" data-agent-prompt="Review my job application pipeline">Review my job pipeline</button>
+            <button type="button" data-agent-prompt="What should I improve before applying for a Front-End Developer role?">Am I ready to apply?</button>
+          </div>
+          <button class="btn primary big" id="openAgentBtn" type="button">Talk to Career Guide <span>→</span></button>
+          <small class="agent-note">Personalized when signed in • Guidance only • The agent does not submit applications or guarantee employment</small>
+        </div>
+        <div class="agent-preview" aria-label="Career Guide Agent preview">
+          <div class="agent-preview-head"><div class="agent-orb">✦</div><div><b>Career Guide Agent</b><span><i></i> Ready to guide</span></div><span class="context-pill">CONTEXT AWARE</span></div>
+          <div class="preview-chat">
+            <div class="chat-bubble user">I have React and JavaScript. What should I do before applying?</div>
+            <div class="chat-bubble agent"><b>Your best next move</b><p>Choose one target frontend role, prove TypeScript/Next.js in a portfolio project, then tailor your CV to measurable frontend impact.</p><ol><li>Run Role Gap for Front-End Developer</li><li>Improve one production-style project</li><li>Score your CV against the role</li><li>Start 5 focused applications</li></ol></div>
+          </div>
+          <div class="agent-context-strip"><span><b>82%</b> readiness</span><span><b>3</b> applications</span><span><b>1</b> interview</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roles" class="section wrap compact">
+      <div class="section-bar"><div><span class="kicker">ROLE EXPLORER</span><h2>Compare career directions before you apply.</h2><p>Explore role expectations, common skills, portfolio ideas and employers worth researching.</p></div><a class="text-link" href="#assessment">Find my strongest match →</a></div>
+      <div id="roleGrid" class="career-photo-grid"></div>
+    </section>
+
+    <section id="action-plans" class="section soft-section">
+      <div class="wrap">
+        <div class="section-bar"><div><span class="kicker">PERSONALIZED ACTION PLANS</span><h2>Turn a target role into an application plan.</h2><p>Turn the skills and projects you already have into a focused plan for target roles and applications.</p></div><a class="text-link" href="#assessment">Create my plan →</a></div>
+        <div class="action-plan-grid">
+          <article><span class="program-label">DISCOVER</span><h3>Choose a target role</h3><p>Use career matching to compare role fit instead of guessing which title suits you.</p><div><span>Interests</span><span>Strengths</span><span>Role fit</span></div></article>
+          <article><span class="program-label">POSITION</span><h3>Build your evidence</h3><p>Identify missing skills, improve projects and map your experience to employer requirements.</p><div><span>Skill gap</span><span>Projects</span><span>Keywords</span></div></article>
+          <article><span class="program-label">PREPARE</span><h3>Strengthen applications</h3><p>Improve CV wording, practice interview answers and prepare company-specific talking points.</p><div><span>Resume score</span><span>STAR answers</span><span>Company fit</span></div></article>
+          <article><span class="program-label">EXECUTE</span><h3>Run your job search</h3><p>Track applications, interviews, follow-ups and offers in one pipeline.</p><div><span>Saved</span><span>Applied</span><span>Interview</span><span>Offer</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="job-tracker" class="section wrap compact job-tracker-section">
+      <div class="section-bar"><div><span class="kicker">JOB APPLICATION TRACKER</span><h2>Know exactly where every opportunity stands.</h2><p>Add jobs you are targeting and move them through your pipeline. Applications are saved to the signed-in demo account on the backend.</p></div><span class="secure-note">Account feature • server-side demo data</span></div>
+      <div class="tracker-shell">
+        <form id="applicationForm" class="application-form">
+          <div><label>Company</label><input id="applicationCompany" placeholder="e.g. Ferncrest Labs" required></div>
+          <div><label>Role</label><input id="applicationRole" placeholder="e.g. Front-End Developer" required></div>
+          <div><label>Location</label><input id="applicationLocation" placeholder="Remote / Helsinki / Dubai"></div>
+          <div><label>Stage</label><select id="applicationStatus"><option value="saved">Saved</option><option value="applied">Applied</option><option value="interview">Interview</option><option value="offer">Offer</option></select></div>
+          <button class="btn primary" type="submit">Add opportunity</button>
+        </form>
+        <div class="pipeline-summary" id="pipelineSummary"><div><strong>0</strong><span>Saved</span></div><div><strong>0</strong><span>Applied</span></div><div><strong>0</strong><span>Interview</span></div><div><strong>0</strong><span>Offer</span></div></div>
+        <div id="applicationMessage" class="tracker-message">Sign in with the demo account to save and manage job applications.</div>
+        <div class="pipeline-board" id="pipelineBoard"></div>
+      </div>
+    </section>
+
+    <section id="company-fit" class="section company-fit-section">
+      <div class="wrap">
+        <div class="section-bar"><div><span class="kicker">COMPANY FIT EXPLORER</span><h2>Research companies with a role-first mindset.</h2><p>Use these fictional employer profiles to practice comparing role families, skill expectations and interview priorities.</p></div><small class="section-note">Made-up companies · not live vacancies</small></div>
+        <div class="company-fit-grid">
+          <article><span class="co-mark" style="--c:#2f7d5b">FL</span><span>FERNCREST LABS &middot; PRODUCT ENGINEERING</span><h3>Frontend • Full Stack • AI</h3><p>Focus your preparation on problem solving, scalable product thinking, fundamentals and measurable project impact.</p><b>Research next: role requirements → interview format → team products</b></article>
+          <article><span class="co-mark" style="--c:#3d5fc4">QC</span><span>QUILLSTACK CLOUD &middot; CLOUD &amp; SOFTWARE</span><h3>Full Stack • Cloud • Data</h3><p>Map your experience to collaboration, customer impact, engineering fundamentals and cloud technologies.</p><b>Research next: job family → skills → portfolio evidence</b></article>
+          <article><span class="co-mark" style="--c:#6a7385">SS</span><span>SALTMARSH SOFTWARE &middot; TECHNOLOGY &amp; OPERATIONS</span><h3>Backend • Cloud • Data</h3><p>Prepare quantified examples that show ownership, delivery, reliability and structured decision making.</p><b>Research next: role scope → team values → STAR stories</b></article>
+          <article><span class="co-mark" style="--c:#1f8a9c">BC</span><span>BRIGHTMOOR CONSULTING &middot; CONSULTING &amp; TECHNOLOGY</span><h3>Cloud • QA • Digital</h3><p>Show adaptable problem solving, client communication, delivery discipline and practical technology breadth.</p><b>Research next: service line → client work → required certifications</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="assessment" class="section assessment-section">
+      <div class="wrap split">
+        <div><span class="kicker">AI CAREER MATCH</span><h2>Which role should you target first?</h2><p>Choose what sounds like you. CareerPilot scores your strongest role matches, explains why and helps you focus your next applications.</p><div class="tip">Choose 2–4 items in each group for a more useful result.</div></div>
+        <div class="tool-card">
+          <form id="assessmentForm">
+            <label>What interests you?</label><div class="select-grid" data-group="interests"></div>
+            <label>Your strongest qualities</label><div class="select-grid" data-group="strengths"></div>
+            <label>Skills you already have <small>(comma separated)</small></label><input id="skillsInput" placeholder="JavaScript, React, Python, SQL..." />
+            <button class="btn primary full" type="submit">Calculate my role fit</button>
+          </form>
+          <div id="matchResults" class="results"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="career-tools" class="section dark-tools">
+      <div class="wrap">
+        <div class="section-head light-head"><span class="kicker">APPLICATION AI TOOLS</span><h2>Improve the material employers actually evaluate.</h2><p>Analyze role skills, resume content and interview answers before you submit applications.</p></div>
+        <div class="workspace-tabs"><button class="tab active" data-tab="gap">Role Gap</button><button class="tab" data-tab="resume">Resume AI</button><button class="tab" data-tab="interview">Interview AI</button></div>
+        <div class="workspace">
+          <div class="tool-panel active" id="panel-gap"><h3>Role Gap Analyzer</h3><select id="gapRole"></select><input id="gapSkills" placeholder="Your skills: React, JavaScript, SQL..."/><button id="gapBtn" class="btn primary">Compare with role</button><div id="gapResult" class="panel-result"></div></div>
+          <div class="tool-panel" id="panel-resume"><h3>Resume Intelligence</h3><select id="resumeRole"></select><textarea id="resumeText" rows="8" placeholder="Paste your resume text here..."></textarea><button id="resumeBtn" class="btn primary">Score for this role</button><div id="resumeResult" class="panel-result"></div></div>
+          <div class="tool-panel" id="panel-interview"><h3>Interview Coach</h3><div class="question-box">Tell me about a challenging project you worked on. What was your role, what did you do, and what was the result?</div><textarea id="interviewAnswer" rows="7" placeholder="Write your answer using the STAR structure..."></textarea><button id="interviewBtn" class="btn primary">Review my answer</button><div id="interviewResult" class="panel-result"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="career-proof" class="section wrap compact career-proof-section">
+      <div class="section-bar"><div><span class="kicker">CAREER READINESS PROOF</span><h2>Finish with an application-readiness report you can act on.</h2><p>Your report summarizes role fit, skill gaps, resume preparation, interview practice and application activity. A Career Readiness Certificate is available as a portfolio demonstration of platform milestones.</p></div><button class="text-link button-link" id="certificatePreviewBtn">Preview readiness certificate →</button></div>
+      <div class="readiness-report-grid">
+        <article class="readiness-report"><span class="report-chip">CAREER PROFILE</span><h3>Front-End Developer readiness</h3><div class="readiness-score"><strong>82</strong><span>/100</span></div><div class="report-bars"><p><span>Core skills</span><b style="--w:88%"></b></p><p><span>Resume evidence</span><b style="--w:76%"></b></p><p><span>Interview prep</span><b style="--w:71%"></b></p><p><span>Application activity</span><b style="--w:64%"></b></p></div></article>
+        <article class="proof-list"><h3>What “ready” means in CareerPilot</h3><ul><li>Target role selected and role-fit reviewed</li><li>Major skill gaps identified</li><li>Resume aligned to role keywords and achievements</li><li>At least three interview answers practiced</li><li>Applications are being tracked consistently</li></ul><button class="btn outline" id="proofCertificateBtn" type="button">View sample certificate</button></article>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+<div class="wrap">
+<div class="section-bar pricing-head">
+<div><span class="kicker">CAREERPILOT PLANS</span><h2>Start free. Upgrade when you are ready to go further.</h2><p>Sample plans for this portfolio project. The checkout is a <b>demo order confirmation</b>: there are no payment fields and nothing is charged.</p></div>
+<span class="secure-note">Demo checkout • No payment is processed</span>
+</div>
+<div class="pricing-grid">
+<article class="price-card">
+<div class="price-top"><span class="plan-chip">STARTER</span><h3>Free</h3><p>Build your direction before you pay for anything.</p></div>
+<div class="price"><strong>$0</strong><span>/ forever</span></div>
+<ul><li>✓ Career path matching</li><li>✓ Skills-gap snapshot</li><li>✓ Basic resume feedback</li><li>✓ Roadmap preview</li></ul>
+<button class="btn outline full" data-open="register">Create demo account</button>
+</article>
+<article class="price-card featured-plan">
+<div class="popular-ribbon">MOST POPULAR</div>
+<div class="price-top"><span class="plan-chip">CAREERPILOT PRO</span><h3>Job Search Workspace</h3><p>For learners actively preparing applications and interviews.</p></div>
+<div class="price"><strong>$19</strong><span>/ month</span></div>
+<ul><li>✓ Everything in Starter</li><li>✓ Unlimited resume analysis</li><li>✓ Mock interview coaching</li><li>✓ Job tracker &amp; readiness reporting</li><li>✓ Priority career roadmaps</li></ul>
+<button class="btn primary full buy-plan" data-plan="pro">Choose Pro</button>
+</article>
+<article class="price-card">
+<div class="price-top"><span class="plan-chip">CAREER ACCELERATOR</span><h3>Job-Ready Pack</h3><p>For a focused portfolio, CV and interview preparation sprint.</p></div>
+<div class="price"><strong>$59</strong><span>/ one-time</span></div>
+<ul><li>✓ Everything in Pro</li><li>✓ Portfolio project checklist</li><li>✓ Advanced interview practice</li><li>✓ CV / profile readiness plan</li><li>✓ Career readiness certificate</li></ul>
+<button class="btn outline full buy-plan" data-plan="accelerator">Choose Accelerator</button>
+</article>
+</div>
+</div>
+</section>
+
+    <section class="cta wrap"><div><span class="kicker">TURN SKILLS INTO OPPORTUNITIES</span><h2>Build a smarter, more organized job search.</h2><p>Choose target roles, improve application materials, prepare interviews and keep every opportunity moving forward.</p></div><button class="btn light big" data-open="register">Try the demo</button></section>
+  </main>
+
+  <footer><div class="wrap footer-grid"><div><a class="brand light-brand" href="#home"><span class="brand-mark">➤</span><span>CareerPilot <b>AI</b></span></a><p>Career intelligence, application preparation and job-search tracking for modern technology careers.</p></div><div><b>Career workspace</b><a href="#career-agent">Career Guide Agent</a><a href="#assessment">Career match</a><a href="#job-tracker">Application tracker</a><a href="#company-fit">Company research</a><a href="#career-tools">Resume & interview AI</a><a href="#pricing">Plans</a></div><div><b>Important</b><p>CareerPilot AI is a portfolio demo by Sabahat Atta. It is not a real career service: all companies, plans and payments are made up, and it does not list live vacancies or guarantee employment.</p></div></div><div class="wrap footer-bottom"><div><a href="https://sabahatatta200.github.io/Portfolio/" target="_blank" rel="noopener">Portfolio</a><a href="https://github.com/sabahatatta200/CareerPilot-AI" target="_blank" rel="noopener">Source code</a></div><span>&copy; 2026 CareerPilot AI, a portfolio demo by Sabahat Atta</span></div></footer>
+
+  <button class="agent-fab" id="agentFab" type="button" aria-label="Open Career Guide Agent"><span>✦</span><b>Career Guide</b></button>
+
+  <dialog class="agent-dialog" id="agentDialog">
+    <div class="agent-dialog-shell">
+      <header class="agent-dialog-head">
+        <div class="agent-orb large">✦</div>
+        <div><strong>Career Guide Agent</strong><span id="agentContextLabel">Career guidance • personalized after sign in</span></div>
+        <button class="close agent-dialog-close" type="button" aria-label="Close Career Guide" onclick="agentDialog.close()">×</button>
+      </header>
+      <div class="agent-chat" id="agentChat" aria-live="polite">
+        <div class="agent-message assistant">
+          <div class="agent-mini-orb">✦</div>
+          <div><b>Hi — I’m your Career Guide.</b><p>I can help you choose a role, prioritize skills, improve your CV, prepare interviews, review your application strategy or build a focused 7-day plan.</p></div>
+        </div>
+      </div>
+      <div class="agent-quick-prompts" id="agentQuickPrompts">
+        <button type="button" data-agent-prompt="Which career role fits me best?">Which role fits me?</button>
+        <button type="button" data-agent-prompt="Plan my next 7 days">Plan my next 7 days</button>
+        <button type="button" data-agent-prompt="How should I improve my CV before applying?">Improve my CV</button>
+        <button type="button" data-agent-prompt="Help me prepare for my next interview">Prepare interview</button>
+        <button type="button" data-agent-prompt="Review my job application pipeline">Review applications</button>
+      </div>
+      <form class="agent-input-row" id="agentForm">
+        <label class="sr-only" for="agentInput">Ask the Career Guide Agent</label>
+        <textarea id="agentInput" rows="1" maxlength="700" placeholder="Ask: What should I do before applying for frontend jobs?" required></textarea>
+        <button class="agent-send" id="agentSend" type="submit" aria-label="Send message">→</button>
+      </form>
+      <footer class="agent-disclaimer">Uses CareerPilot role, readiness and application data when available. Career guidance only; no job guarantee.</footer>
+    </div>
+  </dialog>
+
+  <dialog class="auth-dialog" id="authDialog">
+<div class="auth-shell">
+<aside aria-hidden="true" class="auth-visual">
+<img alt="" src="assets/people/hero-learner.jpg">
+<div class="auth-visual-shade"></div>
+<div class="auth-mini-brand"><span class="brand-mark">➤</span><span>CareerPilot <b>AI</b></span></div>
+<div class="auth-visual-copy">
+<span class="auth-pill">✦ PORTFOLIO DEMO</span>
+<h3>Turn career goals into a clear, job-ready plan.</h3>
+<p>Save your matches, track skill gaps, improve your resume and practice interviews from one place.</p>
+<div class="auth-proof-grid">
+<div><strong>8+</strong><span>Career paths</span></div>
+<div><strong>4</strong><span>AI-style tools</span></div>
+<div><strong>1</strong><span>Readiness plan</span></div>
+</div>
+</div>
+</img></aside>
+<section class="auth-panel">
+<button aria-label="Close" class="close auth-close" onclick="authDialog.close()" type="button">×</button>
+<p class="demo-ribbon">Portfolio demo by Sabahat Atta &middot; not a real career service</p>
+<div class="auth-brand auth-brand-left">
+<span class="auth-overline" id="authOverline">LOCAL DEMO ACCOUNT</span>
+<h2 id="authTitle">Create a local demo account</h2>
+<p id="authSub">Demo accounts are saved only in this demo server's local JSON file. Do not use a real password.</p>
+</div>
+<div class="auth-trust">
+<span>✓ Sample data</span><span>✓ Resume &amp; interview tools</span><span>✓ Nothing is charged</span>
+</div>
+<div class="demo-login-box" id="demoLoginBox">
+<div><span class="demo-badge">DEMO ACCOUNT</span><strong>Try the full signed-in experience</strong><small>Email: demo@careerpilot.test  •  Password: Demo1234!</small></div>
+<button class="demo-fill-btn" id="useDemoLogin" type="button">Use demo login</button>
+</div>
+<form id="authForm" novalidate="">
+<div class="field-group" id="nameWrap">
+<label for="authName">Full name</label>
+<div class="input-wrap"><span class="input-icon">◉</span><input autocomplete="name" id="authName" placeholder="e.g. Demo Learner"/></div>
+</div>
+<div class="field-group">
+<label for="authEmail">Demo email</label>
+<div class="input-wrap"><span class="input-icon">@</span><input autocomplete="email" id="authEmail" placeholder="you@example.test" required="" type="email"/></div>
+</div>
+<div class="field-group">
+<div class="label-row"><label for="authPassword">Demo password</label><small id="passwordHint">Minimum 8 characters</small></div>
+<div class="input-wrap"><span class="input-icon">◆</span><input autocomplete="new-password" id="authPassword" minlength="8" placeholder="Any demo password (8+ characters)" required="" type="password"/><button aria-label="Show password" class="password-toggle" id="passwordToggle" type="button">Show</button></div>
+<div aria-hidden="true" class="password-strength" id="passwordStrength"><i></i><i></i><i></i><span id="passwordStrengthText">Use 8+ characters</span></div>
+</div>
+<button class="btn primary full auth-submit" id="authSubmit" type="submit"><span id="authSubmitText">Create demo account</span><span class="submit-arrow">→</span></button>
+<div aria-live="polite" class="auth-message" id="authMessage" role="status"></div>
+</form>
+<div class="auth-divider"><span>Demo account</span></div>
+<button class="switch" id="authSwitch" type="button">Have a demo account? <b>Enter the demo</b></button>
+<p class="auth-legal">Portfolio demo by Sabahat Atta. Everything stays on this demo server. Do not use a real password.</p>
+</section>
+</div>
+</dialog>
+  <dialog class="payment-dialog" id="paymentDialog">
+<button aria-label="Close" class="close payment-close" onclick="paymentDialog.close()" type="button">×</button>
+<div class="checkout-shell">
+<section class="checkout-main">
+<p class="demo-ribbon">Portfolio demo by Sabahat Atta &middot; not a real career service &middot; no payment is processed</p>
+<div class="checkout-brand"><span class="brand-mark">➤</span><div><b>CareerPilot AI</b><small>Demo order</small></div></div>
+<span class="auth-overline">DEMO PLAN UPGRADE</span>
+<h2 id="checkoutTitle">CareerPilot Pro</h2>
+<p class="checkout-lead">This is a fixed demo summary. There is nothing to type and no money moves.</p>
+<form id="paymentForm">
+<div class="demo-pay-summary"><span aria-hidden="true">💳</span><div><b>Demo card ending 4242</b><small>No payment is processed. This summary is fixed sample text.</small></div></div>
+<button class="btn primary full checkout-pay" id="payNowBtn" type="submit"><span>Confirm demo order</span><strong id="payButtonAmount">$19</strong></button>
+<div aria-live="polite" class="auth-message" id="paymentMessage" role="status"></div>
+<p class="payment-security">Portfolio simulation only. No card, wallet or bank details are requested, sent or stored.</p>
+</form>
+</section>
+<aside class="order-summary">
+<span class="plan-chip">ORDER SUMMARY</span>
+<div class="summary-plan"><div><small>Selected plan</small><strong id="summaryPlan">CareerPilot Pro</strong></div><span id="summaryCadence">Monthly</span></div>
+<div class="summary-line"><span>Plan price</span><b id="summaryPrice">$19.00</b></div>
+<div class="summary-line"><span>Demo tax</span><b>$0.00</b></div>
+<div class="summary-line"><span>Charged</span><b>Nothing (demo)</b></div>
+<div class="summary-total"><span>Total</span><strong id="summaryTotal">$19.00</strong></div>
+<div class="checkout-benefits"><span>✓ Instant demo activation</span><span>✓ Demo receipt ID</span><span>✓ Plan saved to demo account</span><span>✓ Demo order history</span></div>
+<div class="receipt-box" hidden="" id="receiptBox"></div>
+<div class="payment-history"><div class="history-title"><b>Recent demo orders</b><span>Saved server-side</span></div><div id="paymentHistoryList"><small>Enter the demo and confirm a demo order to see receipts here.</small></div></div>
+</aside>
+</div>
+</dialog>
+  <dialog class="certificate-dialog" id="certificateDialog"><button class="close" onclick="certificateDialog.close()">×</button><div class="certificate-full"><div class="cert-corner tl"></div><div class="cert-corner tr"></div><div class="cert-corner bl"></div><div class="cert-corner br"></div><div class="cert-brand big-brand">➤ CareerPilot AI</div><span class="cert-overline">CERTIFICATE OF COMPLETION</span><h2>Career Readiness Program</h2><p>This certifies that</p><strong id="certificateName">CareerPilot Learner</strong><p>has completed the CareerPilot skills, project, profile and interview-readiness pathway.</p><div class="seal large">★</div><div class="cert-signatures"><span>CareerPilot AI<br/><small>Career Workspace</small></span><span>Portfolio Demonstration<br/><small>Readiness Evidence</small></span></div></div><button class="btn primary full" onclick="window.print()">Print / Save as PDF</button><p class="cert-disclaimer">Sample certificate from a portfolio demo by Sabahat Atta. It is not a real credential, academic degree, employer certification or job guarantee.</p></dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
