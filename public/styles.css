@@ -102,3 +102,5 @@
 .footer-bottom a:hover{text-decoration:underline}
 .co-chip b{white-space:normal;line-height:1.2;font-size:11px}
 @media(max-width:700px){.auth-panel>.demo-ribbon{margin:26px 0 14px}}
+.certificate-dialog .close{z-index:2}
+@media(max-width:540px){.logout-btn{display:inline-block;padding:8px 9px}}

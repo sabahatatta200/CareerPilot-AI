@@ -85,7 +85,7 @@ qs('#useDemoLogin')?.addEventListener('click',()=>{setMode('login');qs('#authEma
 qs('#authSwitch').onclick=()=>setMode(authMode==='register'?'login':'register');
 qs('#passwordToggle').onclick=()=>{const input=qs('#authPassword');const show=input.type==='password';input.type=show?'text':'password';qs('#passwordToggle').textContent=show?'Hide':'Show';qs('#passwordToggle').setAttribute('aria-label',show?'Hide password':'Show password')};
 qs('#authPassword').addEventListener('input',updatePasswordStrength);
-authDialog.addEventListener('close',()=>{qs('#authMessage').textContent='';qs('#authPassword').value='';qs('#passwordToggle').textContent='Show';qs('#authPassword').type='password';updatePasswordStrength()});
+authDialog.addEventListener('close',()=>{selectedPlan=null;qs('#authMessage').textContent='';qs('#authPassword').value='';qs('#passwordToggle').textContent='Show';qs('#authPassword').type='password';updatePasswordStrength()});
 qs('#authForm').addEventListener('submit',async e=>{
   e.preventDefault();const name=qs('#authName').value.trim(),email=qs('#authEmail').value.trim(),password=qs('#authPassword').value;
   const msg=qs('#authMessage'),submit=qs('#authSubmit');
@@ -102,7 +102,7 @@ qs('#authForm').addEventListener('submit',async e=>{
 });
 
 // Demo pricing and checkout
-const paymentDialog=qs('#paymentDialog');window.paymentDialog=paymentDialog;
+const paymentDialog=qs('#paymentDialog');window.paymentDialog=paymentDialog;paymentDialog.addEventListener('close',()=>{selectedPlan=null});
 const planCatalog={
   pro:{id:'pro',name:'CareerPilot Pro',price:19,cadence:'Monthly'},
   accelerator:{id:'accelerator',name:'Career Accelerator',price:59,cadence:'One-time'}
